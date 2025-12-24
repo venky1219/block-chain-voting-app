@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vote Recorded</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+  <div class="card center">
+
+    <h2 style="color:green;">Vote Successfully Recorded</h2>
+
+    <p>Your vote has been securely stored.</p>
+
+    <p style="color:gray; font-size:14px;">
+      For security reasons, blockchain details are visible only to the administrator.
+    </p>
+
+    <a href="/"  class="btn" type="submit"> Back to Voting Page</a>
+    <div style="margin-top:10px;">
+  <a href="/admin"  class="btn" type="submit">Admin Login</a>
+</div>
+
+
+  </div>
+</div>
+
+</body>
+</html>

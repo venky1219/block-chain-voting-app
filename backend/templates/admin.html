@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="brand">
+            <div class="subtitle">Blockchain Voting Control Panel</div>
+        </div>
+    </div>
+
+    <div class="card">
+
+        {% if not logged_in %}
+            <!-- ================= ADMIN LOGIN ================= -->
+            <h2>Admin Login</h2>
+            <form method="post">
+                <label>Admin Token</label>
+                <input type="password" name="admin_token" required>
+                <button class="btn">Login</button>
+
+                {% if error %}
+                    <p style="color:red; margin-top:10px;">{{ error }}</p>
+                {% endif %}
+            </form>
+
+        {% else %}
+            <!-- ================= ADMIN DASHBOARD ================= -->
+
+            <!-- BLOCKCHAIN STATUS -->
+            <h3>Blockchain Status</h3>
+            <p>
+                Chain Validity:
+                {% if valid %}
+                    <span style="color:green;font-weight:bold;">✔ VALID</span>
+                {% else %}
+                    <span style="color:red;font-weight:bold;">✖ INVALID</span>
+                {% endif %}
+            </p>
+
+            <!-- 🔴 TAMPER WARNING -->
+            {% if not valid %}
+                <div class="alert danger">
+                    ⚠️ <b>BLOCKCHAIN TAMPERING DETECTED!</b><br>
+                    Data integrity has been compromised.
+                </div>
+            {% endif %}
+
+            <!-- 🔍 TAMPER DETAILS -->
+            {% if tamper_info %}
+                <div class="card" style="margin-top:15px;">
+                    <h3>🔍 Tamper Details</h3>
+                    <p><b>Block Index:</b> {{ tamper_info.block_index }}</p>
+                    <p><b>Hash Before:</b><br>{{ tamper_info.before_hash }}</p>
+                    <p><b>Hash After:</b><br>{{ tamper_info.after_hash }}</p>
+                </div>
+            {% endif %}
+
+            <!-- ACTION BUTTONS -->
+            <form method="post" action="/admin/tamper"
+                  onsubmit="return confirm('This will intentionally tamper the blockchain for demo. Continue?');">
+                <button class="btn danger">⚠️ Simulate Blockchain Tampering</button>
+            </form>
+
+            <form method="post" action="/admin/reset"
+                  onsubmit="return confirm('Are you sure? This will delete all votes!');"
+                  style="margin-top:10px;">
+                <button class="btn">🔄 Reset Votes</button>
+            </form>
+
+            <!-- 📊 STATS -->
+            <div class="stats-row">
+                <div class="stat">
+                    <div class="num">{{ peak.peak_hour }}</div>
+                    <div class="lbl">Peak Voting Hour (IST)</div>
+                </div>
+                <div class="stat">
+                    <div class="num">{{ peak.peak_count }}</div>
+                    <div class="lbl">Votes at Peak</div>
+                </div>
+
+                {% if most_popular.top_candidate %}
+                    <div class="stat" style="background:#e8f5e9;border:2px solid #4caf50;">
+                        <div class="num" style="color:#2e7d32;">{{ most_popular.top_votes }}</div>
+                        <div class="lbl">Most Popular: {{ most_popular_name }}</div>
+                    </div>
+                {% endif %}
+            </div>
+
+            <!-- 🗳 RESULTS -->
+            <h3>Voting Results (Confidential)</h3>
+            <table class="table">
+                <tr>
+                    <th>Rank</th>
+                    <th>Candidate</th>
+                    <th>Votes</th>
+                    <th>First Vote</th>
+                    <th>Last Vote</th>
+                </tr>
+                {% for r in results %}
+                    <tr {% if r.id in most_popular.top_candidates %}style="background:#e8f5e9;font-weight:bold;"{% endif %}>
+                        <td>{{ loop.index }}</td>
+                        <td>{{ r.name }}</td>
+                        <td>{{ r.votes }}</td>
+                        <td>{{ r.first_vote_formatted }}</td>
+                        <td>{{ r.last_vote_formatted }}</td>
+                    </tr>
+                {% endfor %}
+            </table>
+
+            <!-- 🔗 BLOCKCHAIN LEDGER -->
+            <h3>Blockchain Ledger</h3>
+            <div class="chain-list">
+
+                {% for block in chain %}
+                    <div class="block-item {% if tamper_info and block.index == tamper_info.block_index %}tampered{% endif %}">
+                        <b>Block #{{ block.index }}</b>
+                        <p><b>Hash:</b> <span class="hash">{{ block.hash }}</span></p>
+                        <p><b>Previous Hash:</b> <span class="hash">{{ block.prev_hash }}</span></p>
+                        <p><b>Timestamp:</b> {{ block.timestamp | format_timestamp }}</p>
+
+                        {% if block.transactions %}
+                            <ul>
+                                {% for tx in block.transactions %}
+                                    <li>
+                                        Candidate: {{ tx.candidate_id }} |
+                                        Voter Hash: {{ tx.voter_token_hashed[:12] }}...
+                                    </li>
+                                {% endfor %}
+                            </ul>
+                        {% else %}
+                            <p>No transactions (Genesis Block)</p>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+
+            </div>
+
+            <!-- LOGOUT -->
+            <a href="/admin?logout=true" class="btn">Logout</a>
+
+        {% endif %}
+
+    </div>
+
+    <div class="footer">Blockchain Voting System • Admin Access Only</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Election Commite   </title>
+
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="title-row">
+            <img src="{{ url_for('static', filename='Seal_of_Karnataka.svg') }}" alt="Karnataka Seal" class="seal">
+            <h1 style="color:black">{{ election.name }}</h1>
+        </div>
+    </div>
+
+    <!-- CARD -->
+    <div class="card">
+
+        {% if warning %}
+            <div class="alert warning">
+                {{ warning }}
+            </div>
+        {% endif %}
+
+        {% if error %}
+            <div class="alert error">
+                {{ error }}
+            </div>
+        {% endif %}
+
+        <form method="post" action="/vote" id="voteForm">
+
+            <!-- VOTER ID -->
+            <label for="voter_id">Voter Identification Number</label>
+            <input type="text" id="voter_id" name="voter_id" placeholder="KAR0001 – KAR1000" pattern="KAR[0-9]{4}" required>
+
+            <!-- CONSTITUENCY SELECTION -->
+            <label for="constituency">Select Constituency</label>
+            <select name="constituency" id="constituency" required>
+                <option value="">-- Select Constituency --</option>
+                {% for constituency in constituencies %}
+                    <option value="{{ constituency.id }}">{{ constituency.name }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- PARTY SELECTION -->
+            <label for="party">Select Party</label>
+            <select name="party" id="party" required>
+                <option value="">-- Select Party --</option>
+                {% for party in parties %}
+                    <option value="{{ party.id }}">{{ party.name }}</option>
+                {% endfor %}
+            </select>
+
+            <!-- CANDIDATE SELECTION -->
+            <label for="candidate">Select Candidate</label>
+            <select name="candidate" id="candidate" required disabled>
+                <option value="">-- Select Candidate --</option>
+            </select>
+
+            <button class="btn" type="submit">Cast Vote</button>
+        </form>
+
+        <script>
+            // Dynamic candidate loading based on constituency and party selection
+            const constituencySelect = document.getElementById('constituency');
+            const partySelect = document.getElementById('party');
+            const candidateSelect = document.getElementById('candidate');
+
+            function loadCandidates() {
+                const constituencyId = constituencySelect.value;
+                const partyId = partySelect.value;
+
+                // Reset candidate dropdown
+                candidateSelect.innerHTML = '<option value="">-- Select Candidate --</option>';
+                candidateSelect.disabled = true;
+
+                // Only load candidates if both constituency and party are selected
+                if (constituencyId && partyId) {
+                    fetch(`/api/candidates?constituency=${constituencyId}&party=${partyId}`)
+                        .then(response => response.json())
+                        .then(data => {
+                            if (data.candidates && data.candidates.length > 0) {
+                                data.candidates.forEach(candidate => {
+                                    const option = document.createElement('option');
+                                    option.value = candidate.id;
+                                    option.textContent = candidate.name;
+                                    candidateSelect.appendChild(option);
+                                });
+                                candidateSelect.disabled = false;
+                            } else {
+                                candidateSelect.innerHTML = '<option value="">No candidate available</option>';
+                            }
+                        })
+                        .catch(error => {
+                            console.error('Error loading candidates:', error);
+                            candidateSelect.innerHTML = '<option value="">Error loading candidates</option>';
+                        });
+                }
+            }
+
+            // Add event listeners
+            constituencySelect.addEventListener('change', function() {
+                loadCandidates();
+            });
+
+            partySelect.addEventListener('change', function() {
+                loadCandidates();
+            });
+        </script>
+    </div>
+
+    <!-- ADMIN LINK -->
+    <div style="text-align:center; margin-top:20px;">
+        <a href="/admin"  class="btn" type="submit">Admin Login</a>
+    </div>
+
+</div>
+</body>
+</html>

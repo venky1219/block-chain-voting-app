@@ -1,0 +1,234 @@
+[
+  {
+    "voter_token_hashed": "67b4b20bb764d8b6551b35c48061e119d3caf0498404d333d75980c8488c38d2",
+    "candidate_id": "c1",
+    "timestamp": 1765529809.630805,
+    "tx_hash": "762af2f123cb17cbc21f9296711adf04124a25d69896a3cd9a87a52e152edd8f"
+  },
+  {
+    "voter_token_hashed": "67b4b20bb764d8b6551b35c48061e119d3caf0498404d333d75980c8488c38d2",
+    "candidate_id": "c1",
+    "timestamp": 1765529832.620833,
+    "tx_hash": "69b47197d732b9ad5a03421ee2e96ae2cdef7166e2d6846fea81cb419747899f"
+  },
+  {
+    "voter_token_hashed": "67b4b20bb764d8b6551b35c48061e119d3caf0498404d333d75980c8488c38d2",
+    "candidate_id": "c3",
+    "timestamp": 1765530837.9710896,
+    "tx_hash": "e38a1b3f8635ca5f79cc04abc0a3a92098aad9edbf4e1ee8d654b06ad03a293b"
+  },
+  {
+    "voter_token_hashed": "67b4b20bb764d8b6551b35c48061e119d3caf0498404d333d75980c8488c38d2",
+    "candidate_id": "c1",
+    "timestamp": 1765531289.2064416,
+    "tx_hash": "1273cd0acd1fe16b92e2fcb213d0eaca8d52d4abf1b341170b6035c3eeeb7686"
+  },
+  {
+    "voter_token_hashed": "d122163b9448e82b851115b08bfcdaa45a68a418d700e1d265fcd69f20c648ba",
+    "candidate_id": "c1",
+    "timestamp": 1765531737.6267009,
+    "tx_hash": "4b61ba2d81ce277fb79a64ce875281ad22b43cfadcffacee6060a49d064b040f"
+  },
+  {
+    "voter_token_hashed": "d122163b9448e82b851115b08bfcdaa45a68a418d700e1d265fcd69f20c648ba",
+    "candidate_id": "c6",
+    "timestamp": 1765604430.223584,
+    "tx_hash": "14dae123a05ea9da16e7f746bda0e5a887ace46493c6d3f492d361d564eff163"
+  },
+  {
+    "voter_token_hashed": "3516ba5d994141522ce6d8798fa07affa05fb06d55341941a2f71cdf4b1580c2",
+    "candidate_id": "c18",
+    "timestamp": 1765635747.7577398,
+    "tx_hash": "0aa7ad791e89579650dd6e9577bbcc4ad1a234e8b8829a27813862a2d8af5bad"
+  },
+  {
+    "voter_token_hashed": "f53c41d019e706a7626d5c0f26f2a682f6a4721dfa605835956f3ef187b2e514",
+    "candidate_id": "c1",
+    "timestamp": 1765635818.2992299,
+    "tx_hash": "f4172db64ea866aea989488c435d082bbba4e4c65363a28f87a0fbdb38a182cd"
+  },
+  {
+    "voter_token_hashed": "08825bc407a01353e7ed4ed6b047ae7842c03d6c593c0f86a2bee77928cf486f",
+    "candidate_id": "c17",
+    "timestamp": 1765635839.7325196,
+    "tx_hash": "b68381dfffec313b5bfd686311fa67c9b534bf5472484238a19a07992dbf712b"
+  },
+  {
+    "voter_token_hashed": "da0a3104fa7ba4b4430ec5903dc6c1d9743a2c78d76a5963e793d160707bea65",
+    "candidate_id": "c1",
+    "timestamp": 1765636454.3007512,
+    "tx_hash": "78b7539e37d2542b94168db407d94f6df1ee9e0db0ce05f9334c85a63faf6564"
+  },
+  {
+    "voter_token_hashed": "da0a3104fa7ba4b4430ec5903dc6c1d9743a2c78d76a5963e793d160707bea65",
+    "candidate_id": "c1",
+    "timestamp": 1765638748.522985,
+    "tx_hash": "ab8153a85050155a961836c55b798ea0b9cbef57175fb85a477015bf6e8b9a8d"
+  },
+  {
+    "voter_token_hashed": "67b4b20bb764d8b6551b35c48061e119d3caf0498404d333d75980c8488c38d2",
+    "candidate_id": "c1",
+    "timestamp": 1765639454.4102354,
+    "tx_hash": "05fe079096d471ff1fd4b7ec67c94de0165d86e019a4c00fa1a4dcedc4f72830"
+  },
+  {
+    "voter_token_hashed": "04d6963448bddbae1d902568d32e9e42a889ee5565969b3dd4742a0cdf14251f",
+    "candidate_id": "c1",
+    "timestamp": 1765771104.9696739,
+    "tx_hash": "b33a635897c655771c2fd94402625b0c91b4da8961df12043239a00c07c3f9d8"
+  },
+  {
+    "voter_token_hashed": "4e250b128eeedac8d69689a797316557fb013e7becc918f80b7299df2443edec",
+    "candidate_id": "c5",
+    "timestamp": 1765771221.9043567,
+    "tx_hash": "a981e1e6f1acc4cb111d895eae61e89a33d6ad2c30a4bf18322b69911047858b"
+  },
+  {
+    "voter_token_hashed": "67b4b20bb764d8b6551b35c48061e119d3caf0498404d333d75980c8488c38d2",
+    "candidate_id": "c1",
+    "timestamp": 1765771439.3959968,
+    "tx_hash": "c6e075d0b66c5b1bf78804c956cc901a875f6f88c63e1b26f88e4ab6893e4bd2"
+  },
+  {
+    "voter_token_hashed": "67b4b20bb764d8b6551b35c48061e119d3caf0498404d333d75980c8488c38d2",
+    "candidate_id": "c15",
+    "timestamp": 1765771635.2077467,
+    "tx_hash": "16a852270214e2a7d9ac51089153f77c22ab9ea9321decc295ac066dd8571999"
+  },
+  {
+    "voter_token_hashed": "8604608c013d5516168c47eb3a2b1df12188a59ba3deef12d9d157cce4910aaf",
+    "candidate_id": "c1",
+    "timestamp": 1765778112.662033,
+    "tx_hash": "db73fc092f59a3c23b8b27ccc9b9ce003606b1bf388b24d9ffb5602eb33c3039"
+  },
+  {
+    "voter_token_hashed": "a1cc3c8dd89fe95c317a78f2522294a7cec1522c05f3b12836698706b4c76d2d",
+    "candidate_id": "BJP1",
+    "timestamp": 1765781431.0042567,
+    "tx_hash": "6cef5cced7c1cbc622183c0ea3176169df84f9c27a4cb67055cd1c3a8cedf7b3"
+  },
+  {
+    "voter_token_hashed": "3b30b0513d10d00c42103218ba3df252618021235b8aa52160e9fa1324c930d8",
+    "candidate_id": "INC1",
+    "timestamp": 1765781471.9991074,
+    "tx_hash": "162590f0056355b026632e2c6e48dfb4b1c35f41884f7672c53825b6487e3cec"
+  },
+  {
+    "voter_token_hashed": "27e77c7839050eb8ef7d285420eb056937ef74ee30c261fb46eb82dfc0600f67",
+    "candidate_id": "BJP1",
+    "timestamp": 1765788842.8734765,
+    "tx_hash": "8a6a5d8add684aa4e5eaa8a162801f2f253315cc44e0b3cb7bc28354a4acdd88"
+  },
+  {
+    "voter_token_hashed": "e9a941f92b48158682a06583ad2a99d3f42424d0afc0e443bb5b3f255252033a",
+    "candidate_id": "BJP1",
+    "timestamp": 1766035665.951094,
+    "tx_hash": "7231cce3111ed8b05c602178e08e07cbb3942553b7d200e98aa44e97060ae8cc"
+  },
+  {
+    "voter_token_hashed": "bcc151d44bc50f432518e694ec70ec2dbcaf1fdfcb20b837c0434493adbfa2ba",
+    "candidate_id": "BJP3",
+    "timestamp": 1766035693.982135,
+    "tx_hash": "e7e924830c138356f446bdb3e3f63af6a888921510a7f24fe13a356866cea527"
+  },
+  {
+    "voter_token_hashed": "83843e5ef5cebad836dc135df3ff22bb40074a2ad30af5c3d625e05d271dc07f",
+    "candidate_id": "BJP1",
+    "timestamp": 1766037553.404576,
+    "tx_hash": "d3a8bca87bea681248be1e29787b150d56bb0793225e2f0c7637572b37df161c"
+  },
+  {
+    "voter_token_hashed": "2b83c01665bd2824dac3a67fa1247eaaeb63e12b30f79322605ce8b25fe352b6",
+    "candidate_id": "INC2",
+    "timestamp": 1766037593.8306305,
+    "tx_hash": "677f5d4264747860c8f180c7ed1daedb145855d40f470fbf0562e82e6d50417a"
+  },
+  {
+    "voter_token_hashed": "68906ddc0cd35fa1974053e7327257aba4f4f82a141e66975c0f00f3ff2fbdf4",
+    "candidate_id": "BJP001",
+    "timestamp": 1766038334.4061508,
+    "tx_hash": "9e6bbb107148dd35cc9df35eb02b523e2530c4996ea835f68027a40c736cbd1a",
+    "constituency_id": "CONST001",
+    "party_id": "BJP"
+  },
+  {
+    "voter_token_hashed": "07aec3ebc43e1ae240912f2e17b0bc43057c875f55e32ba4aafcef5d4ad48840",
+    "candidate_id": "BJP001",
+    "timestamp": 1766041170.4710925,
+    "tx_hash": "c72419517ac27753c948b256bb821b6e3de7ce5172f5f00051fda79b6321d9fd",
+    "constituency_id": "CONST001",
+    "party_id": "BJP"
+  },
+  {
+    "voter_token_hashed": "68906ddc0cd35fa1974053e7327257aba4f4f82a141e66975c0f00f3ff2fbdf4",
+    "candidate_id": "BJP001",
+    "timestamp": 1766045949.860208,
+    "tx_hash": "b1affc0149d08c46aced1286609156b4a4c87d1484dcac157d0234c124831365",
+    "constituency_id": "CONST001",
+    "party_id": "BJP"
+  },
+  {
+    "voter_token_hashed": "f18f0c76f5873de75c372a48693d1413ca763379a80b33910fd4a39dcfd72927",
+    "candidate_id": "BJP001",
+    "timestamp": 1766066300.3801363,
+    "tx_hash": "ddf85255879ea87f6e292957bbac1dec23e4efb7064cdf25afd75f2a5b04a44e",
+    "constituency_id": "CONST001",
+    "party_id": "BJP"
+  },
+  {
+    "voter_token_hashed": "bdb3d6d2d570c933021b1b406b2b56dc45a616bd5b28fae70f67a2741910b75a",
+    "candidate_id": "BJP003",
+    "timestamp": 1766066353.694167,
+    "tx_hash": "8c89dd65f5f46e539497c9083f071f03330c07c84be4228a7a64e6284c869932",
+    "constituency_id": "CONST003",
+    "party_id": "BJP"
+  },
+  {
+    "voter_token_hashed": "5f265fc147f887131bbee223322367dca84e28aa45bd5a4790875625d839b1ad",
+    "candidate_id": "INC004",
+    "timestamp": 1766066397.7752895,
+    "tx_hash": "bac904529002b9cc884c14f5f4d50c784619f29aec4a1b6d1ec907c688c5a029",
+    "constituency_id": "CONST004",
+    "party_id": "INC"
+  },
+  {
+    "voter_token_hashed": "320274ae8720a02ee41e96cb5b7d42c4a4306c2f0f0447b5229863e5a681a6c9",
+    "candidate_id": "INC002",
+    "timestamp": 1766066442.789683,
+    "tx_hash": "1db73e68419d561a0b957f96b2f82bf6e0ccd4d66944c8f799e67197235a82ba",
+    "constituency_id": "CONST002",
+    "party_id": "INC"
+  },
+  {
+    "voter_token_hashed": "f092600662303d4bd398aaf1f1a1bf25704203d5c59904f167a246ede7a02263",
+    "candidate_id": "INC003",
+    "timestamp": 1766066469.967367,
+    "tx_hash": "2aa520314208698f4169d4277ef6fda4a59967bc111968b9ed30c0c4e14ce8b2",
+    "constituency_id": "CONST003",
+    "party_id": "INC"
+  },
+  {
+    "voter_token_hashed": "c24f9622b72a953c0b136f4ac889a10f50505f1f95a79cf635c8c8a106039d98",
+    "candidate_id": "BJP002",
+    "timestamp": 1766560977.884886,
+    "tx_hash": "83f7cf381a8c72f57eb47e33ffcf3f36bc20f6d53184e8dc00231d3a978c97a4",
+    "constituency_id": "CONST002",
+    "party_id": "BJP"
+  },
+  {
+    "voter_token_hashed": "d3b3b99afb8edbab4e91c10c4863f5115dfc524e5c3b6113ce26483db386b15c",
+    "candidate_id": "BJP001",
+    "timestamp": 1766561051.5454335,
+    "tx_hash": "3724f46f6fd0f39a1b611e62998fa464b56fc334a0c5fa05650b80d053544226",
+    "constituency_id": "CONST001",
+    "party_id": "BJP"
+  },
+  {
+    "voter_token_hashed": "c0977abf440b3de1c2d4aa9622f0c7f845e1261c0fc59a30fef43f71ceabdc89",
+    "candidate_id": "BJP005",
+    "timestamp": 1766561462.4965606,
+    "tx_hash": "a8775ebd7dade3b73019f46b0c60e53b107f0d18f850b8faa18bc3bc67670b93",
+    "constituency_id": "CONST005",
+    "party_id": "BJP"
+  }
+]
